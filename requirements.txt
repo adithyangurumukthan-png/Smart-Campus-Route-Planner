@@ -1,0 +1,8 @@
+Flask
+networkx
+matplotlib
+streamlit
+numpy
+pandas
+scikit-learn
+pytest
